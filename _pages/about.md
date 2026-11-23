@@ -5,7 +5,7 @@ excerpt: "PhD Scholar in Statistics, Banaras Hindu University"
 author_profile: true
 ---
 
-I am a PhD scholar and Junior Research Fellow (JRF) in Statistics at the
+I am a PhD scholar and Junior Research Fellow (JRF) in Statistics at the Department of Statistics, 
 Institute of Science, Banaras Hindu University (BHU), Varanasi. 
 I began my PhD in February 2026, funded by the UGC-JRF fellowship.
 
