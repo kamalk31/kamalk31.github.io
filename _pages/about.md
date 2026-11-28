@@ -13,7 +13,6 @@ I began my PhD in February 2026, funded by the UGC-JRF fellowship.
 
 - Competing risks and multistate models
 - Bayesian survival analysis
-- Variational inference
 - Reliability and statistical inference
 
 ## Background
